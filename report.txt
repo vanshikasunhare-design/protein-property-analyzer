@@ -1,0 +1,28 @@
+Protein Sequence: MSKGEELFTGVVPILVELDGDVNGHKFSVSGEGEG
+Protein Length: 35
+Molecular Weight: 3633.9857
+Aromaticity: 0.05714285714285714
+Isoelectric Point (pI): 4.246577644348145
+Instability Index: 33.74571428571428
+
+Amino Acid Composition:
+A: 0
+C: 0
+D: 2
+E: 5
+F: 2
+G: 7
+H: 1
+I: 1
+K: 2
+L: 3
+M: 1
+N: 1
+P: 1
+Q: 0
+R: 0
+S: 3
+T: 1
+V: 5
+W: 0
+Y: 0
